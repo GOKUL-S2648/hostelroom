@@ -1,0 +1,857 @@
+
+.hostel-page {
+  --ink: #18232b;
+  --muted: #788078;
+  --gold: #a58b60;
+  --cream: #f3f0e9;
+  --line: #e6e1d7;
+  background: #faf9f6;
+  color: var(--ink);
+  font-family: "Inter", "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+
+/* NAVIGATION */
+
+.hostel-nav {
+  height: 78px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ebe8e1;
+  background: #faf9f6;
+}
+
+.hostel-logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  text-align: left;
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+.hostel-logo-mark {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  background: var(--ink);
+  color: #d8c39b;
+}
+
+.hostel-logo small {
+  display: block;
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.hostel-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.hostel-nav-links a,
+.hostel-learn {
+  color: #555e5c;
+  text-decoration: none;
+  font-size: 12px;
+  transition: color .2s;
+}
+
+.hostel-nav-links a:hover,
+.hostel-learn:hover {
+  color: var(--gold);
+}
+
+.hostel-nav-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 17px;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: white;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hostel-hero {
+  min-height: 660px;
+  padding: 85px 7% 95px;
+  display: grid;
+  grid-template-columns: 1fr 0.95fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.hostel-status,
+.hostel-kicker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--gold);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hostel-status {
+  margin-bottom: 27px;
+}
+
+.hostel-status span {
+  width: 7px;
+  height: 7px;
+  background: #a58b60;
+  border-radius: 50%;
+}
+
+.hostel-hero h1 {
+  font-size: clamp(46px, 5.2vw, 74px);
+  line-height: 1.08;
+  letter-spacing: -4px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.hostel-hero h1 span {
+  color: #9d8866;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.hostel-hero-text {
+  max-width: 440px;
+  margin: 25px 0 28px;
+  color: #788078;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.hostel-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.hostel-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  padding: 15px 20px;
+  background: var(--ink);
+  color: white;
+  border: 1px solid var(--ink);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.hostel-primary:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+}
+
+.hostel-learn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hostel-mini-stats {
+  display: flex;
+  gap: 35px;
+  border-top: 1px solid var(--line);
+  margin-top: 55px;
+  padding-top: 23px;
+}
+
+.hostel-mini-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.hostel-mini-stats strong {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.hostel-mini-stats span {
+  color: #8a8e87;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+/* HERO IMAGE */
+
+.hostel-visual {
+  position: relative;
+  padding-bottom: 35px;
+}
+
+.hostel-visual-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 13px;
+  font-size: 9px;
+  letter-spacing: 1.2px;
+  color: #85877f;
+}
+
+.hostel-visual-ready {
+  color: #667c65;
+}
+
+.hostel-visual-ready i {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: #779a70;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.hostel-hero-image {
+  height: 425px;
+  position: relative;
+  overflow: hidden;
+  background: #d6d3cb;
+}
+
+.hostel-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hostel-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(12, 20, 24, .68),
+    transparent 55%
+  );
+}
+
+.hostel-image-caption {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  color: white;
+}
+
+.hostel-image-caption span {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.hostel-image-caption strong {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.hostel-image-index {
+  position: absolute;
+  right: 18px;
+  top: 18px;
+  color: white;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+/* FLOATING PANEL */
+
+.hostel-floating-panel {
+  position: absolute;
+  right: -30px;
+  bottom: 0;
+  width: 275px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #eeeae2;
+  box-shadow: 0 12px 35px rgba(25, 35, 38, .12);
+}
+
+.hostel-panel-heading,
+.hostel-panel-heading > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hostel-panel-heading > div {
+  gap: 10px;
+}
+
+.hostel-panel-icon {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  background: #f0ede5;
+  color: var(--gold);
+}
+
+.hostel-panel-heading strong {
+  display: block;
+  font-size: 9px;
+  letter-spacing: .7px;
+}
+
+.hostel-panel-heading small {
+  display: block;
+  font-size: 8px;
+  color: #999;
+  margin-top: 5px;
+}
+
+.hostel-panel-active {
+  font-size: 8px;
+  color: #6c896b;
+}
+
+.hostel-panel-divider {
+  height: 1px;
+  background: #eee;
+  margin: 16px 0;
+}
+
+.hostel-panel-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 13px;
+  font-size: 8px;
+  letter-spacing: .5px;
+  color: #8b908a;
+}
+
+.hostel-panel-row strong {
+  color: #506b54;
+  font-size: 8px;
+}
+
+/* FEATURE STRIP */
+
+.hostel-techbar {
+  min-height: 85px;
+  padding: 20px 7%;
+  background: #efede6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.hostel-tech-title {
+  font-size: 9px;
+  color: #969184;
+  letter-spacing: 1.5px;
+}
+
+.hostel-techbar > div:not(:first-child) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #515b58;
+}
+
+/* FEATURES */
+
+.hostel-features {
+  padding: 110px 7%;
+}
+
+.hostel-section-head {
+  display: flex;
+  gap: 35px;
+  align-items: flex-start;
+  margin-bottom: 55px;
+}
+
+.hostel-section-number,
+.hostel-intelligence-number {
+  color: var(--gold);
+  font-size: 12px;
+  padding-top: 7px;
+}
+
+.hostel-section-head h2,
+.hostel-workflow h2,
+.hostel-facilities h2,
+.hostel-intelligence h2,
+.hostel-final h2 {
+  margin: 13px 0 0;
+  font-size: clamp(38px, 4.5vw, 58px);
+  line-height: 1.1;
+  letter-spacing: -2.5px;
+  font-weight: 500;
+}
+
+.hostel-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.hostel-feature-card {
+  min-height: 260px;
+  padding: 28px 27px;
+  position: relative;
+  border-right: 1px solid var(--line);
+  transition: background .25s;
+}
+
+.hostel-feature-card:first-child {
+  padding-left: 0;
+}
+
+.hostel-feature-card:last-child {
+  border-right: none;
+}
+
+.hostel-feature-card:hover {
+  background: #f4f1e9;
+}
+
+.hostel-card-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: #efede6;
+  color: var(--gold);
+}
+
+.hostel-card-number {
+  position: absolute;
+  top: 33px;
+  right: 25px;
+  color: #aaa69c;
+  font-size: 10px;
+}
+
+.hostel-feature-card h3 {
+  margin: 27px 0 12px;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.hostel-feature-card p {
+  max-width: 270px;
+  color: #858981;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.hostel-card-arrow {
+  position: absolute;
+  right: 25px;
+  bottom: 22px;
+  font-size: 18px;
+  color: var(--gold);
+}
+
+/* WORKFLOW */
+
+.hostel-workflow {
+  padding: 100px 7%;
+  background: #17232b;
+  color: white;
+  display: grid;
+  grid-template-columns: .85fr 1fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.hostel-workflow h2 {
+  color: white;
+}
+
+.hostel-workflow-copy > p {
+  max-width: 380px;
+  margin: 25px 0;
+  color: #aeb5b3;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.hostel-outline-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 17px;
+  background: transparent;
+  border: 1px solid #718079;
+  color: white;
+  font-size: 11px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.hostel-outline-button:hover {
+  background: white;
+  color: #17232b;
+}
+
+.hostel-workflow-list {
+  border-top: 1px solid #3a454a;
+}
+
+.hostel-workflow-item {
+  min-height: 95px;
+  display: grid;
+  grid-template-columns: 35px 1fr 20px;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #3a454a;
+}
+
+.hostel-workflow-item > span {
+  color: #c2a779;
+  font-size: 11px;
+}
+
+.hostel-workflow-item strong {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.hostel-workflow-item p {
+  margin: 7px 0 0;
+  font-size: 11px;
+  color: #9ba6a5;
+}
+
+.hostel-workflow-item > svg {
+  color: #c2a779;
+}
+
+/* FACILITIES */
+
+.hostel-facilities {
+  padding: 110px 7%;
+}
+
+.hostel-facilities-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 45px;
+}
+
+.hostel-facilities-heading > p {
+  max-width: 340px;
+  color: #81877f;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.hostel-facility-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+
+.hostel-facility-card {
+  height: 310px;
+  position: relative;
+  overflow: hidden;
+  background: #ddd;
+}
+
+.hostel-facility-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s;
+}
+
+.hostel-facility-card:hover img {
+  transform: scale(1.05);
+}
+
+.hostel-facility-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 40%, rgba(0,0,0,.7));
+}
+
+.hostel-facility-card > div {
+  position: absolute;
+  bottom: 23px;
+  left: 22px;
+  z-index: 1;
+  color: white;
+}
+
+.hostel-facility-card span {
+  font-size: 8px;
+  letter-spacing: 1.5px;
+}
+
+.hostel-facility-card h3 {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 9px 0 0;
+}
+
+/* INTELLIGENCE */
+
+.hostel-intelligence {
+  padding: 85px 7%;
+  background: #eeece5;
+}
+
+.hostel-intelligence-grid {
+  display: grid;
+  grid-template-columns: 45px 1fr 1fr;
+  align-items: center;
+  gap: 35px;
+}
+
+.hostel-intelligence h2 {
+  font-size: clamp(36px, 4vw, 51px);
+}
+
+.hostel-intelligence-grid > div:nth-child(2) p {
+  max-width: 420px;
+  color: #7b827a;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-top: 20px;
+}
+
+.hostel-intelligence-points {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+  padding-left: 25px;
+  border-left: 1px solid #d6d2c8;
+}
+
+.hostel-intelligence-points span {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 12px;
+  color: #59645d;
+}
+
+.hostel-intelligence-points svg {
+  color: #9c865f;
+}
+
+/* FINAL CTA */
+
+.hostel-final {
+  padding: 100px 7%;
+  background: #faf9f6;
+}
+
+.hostel-final-grid {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.hostel-final-right {
+  max-width: 380px;
+}
+
+.hostel-final-right p {
+  color: #7b827a;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 22px;
+}
+
+/* FOOTER */
+
+.hostel-footer {
+  min-height: 75px;
+  padding: 18px 7%;
+  background: #17232b;
+  color: #b5bcb9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.hostel-footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 12px;
+  letter-spacing: .5px;
+}
+
+.hostel-footer-brand .hostel-logo-mark {
+  width: 30px;
+  height: 30px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .hostel-hero {
+    gap: 40px;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hostel-floating-panel {
+    right: -10px;
+  }
+
+  .hostel-workflow {
+    gap: 45px;
+  }
+
+  .hostel-techbar {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 750px) {
+  .hostel-nav {
+    padding: 0 5%;
+  }
+
+  .hostel-nav-links {
+    display: none;
+  }
+
+  .hostel-hero {
+    grid-template-columns: 1fr;
+    padding: 65px 6%;
+    gap: 65px;
+  }
+
+  .hostel-hero h1 {
+    font-size: 54px;
+  }
+
+  .hostel-hero-image {
+    height: 350px;
+  }
+
+  .hostel-floating-panel {
+    right: 0;
+  }
+
+  .hostel-mini-stats {
+    gap: 18px;
+  }
+
+  .hostel-mini-stats span {
+    font-size: 7px;
+  }
+
+  .hostel-features,
+  .hostel-facilities {
+    padding: 75px 6%;
+  }
+
+  .hostel-feature-grid,
+  .hostel-facility-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hostel-feature-card {
+    border-right: none;
+    border-bottom: 1px solid var(--line);
+    padding: 25px 10px;
+  }
+
+  .hostel-feature-card:first-child {
+    padding-left: 10px;
+  }
+
+  .hostel-workflow {
+    grid-template-columns: 1fr;
+    padding: 75px 6%;
+  }
+
+  .hostel-facilities-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hostel-facility-card {
+    height: 280px;
+  }
+
+  .hostel-intelligence-grid {
+    grid-template-columns: 30px 1fr;
+  }
+
+  .hostel-intelligence-points {
+    grid-column: 2;
+    border-left: none;
+    padding-left: 0;
+  }
+
+  .hostel-final-grid {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hostel-footer {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 420px) {
+  .hostel-nav-button {
+    padding: 10px;
+    font-size: 9px;
+  }
+
+  .hostel-logo {
+    font-size: 11px;
+  }
+
+  .hostel-hero h1 {
+    font-size: 45px;
+    letter-spacing: -2px;
+  }
+
+  .hostel-floating-panel {
+    width: 245px;
+  }
+
+  .hostel-mini-stats {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,1192 @@
+
+/* ==========================================
+   SMART HOSTEL - STUDENT PORTAL
+   Navy Blue and White Theme
+========================================== */
+
+.student-layout,
+.student-layout * {
+  box-sizing: border-box;
+}
+
+.student-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background: #f4f7fb;
+  color: #17233b;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* SIDEBAR */
+
+.student-layout .student-sidebar {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1000;
+  display: flex !important;
+  flex-direction: column !important;
+  width: 180px !important;
+  min-width: 180px !important;
+  height: 100vh;
+  padding: 22px 10px;
+  overflow-y: auto;
+  background: #101d38 !important;
+  color: #ffffff !important;
+}
+
+.student-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 7px 25px;
+  border-bottom: 1px solid #293651;
+}
+
+.student-brand-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: #2389f8;
+  color: #ffffff;
+}
+
+.student-brand h2 {
+  margin: 0 0 5px;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.student-brand span {
+  color: #a9b7d0;
+  font-size: 8px;
+  letter-spacing: 0.8px;
+  line-height: 1.8;
+}
+
+.student-role-label {
+  margin: 27px 9px 13px;
+  color: #8494b2;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+/* NAVIGATION */
+
+.student-layout .student-nav {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 7px;
+  width: 100%;
+}
+
+.student-layout .student-nav-link {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 12px !important;
+  width: 100% !important;
+  min-height: 41px;
+  padding: 10px 12px !important;
+  margin: 0 !important;
+  border: none !important;
+  border-radius: 8px !important;
+  background: transparent !important;
+  color: #cbd5e1 !important;
+  font-family: inherit;
+  font-size: 12px !important;
+  font-weight: 400;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.student-layout .student-nav-link svg {
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  color: #cbd5e1 !important;
+}
+
+.student-layout .student-nav-link:hover {
+  background: #1e2d49 !important;
+  color: #ffffff !important;
+}
+
+.student-layout .student-nav-link.active {
+  background: #2389f8 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px #2389f833;
+}
+
+.student-layout .student-nav-link.active svg {
+  color: #ffffff !important;
+}
+
+/* SIDEBAR ACCOUNT */
+
+.student-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 17px;
+  border-top: 1px solid #293651;
+}
+
+.student-sidebar-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px;
+  margin-bottom: 14px;
+}
+
+.student-small-avatar,
+.student-top-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #dceaff;
+  color: #1767c2;
+  font-weight: 700;
+}
+
+.student-small-avatar {
+  width: 34px;
+  height: 34px;
+}
+
+.student-sidebar-profile strong,
+.student-sidebar-profile span {
+  display: block;
+}
+
+.student-sidebar-profile strong {
+  color: #ffffff;
+  font-size: 11px;
+}
+
+.student-sidebar-profile span {
+  margin-top: 4px;
+  color: #9cabc3;
+  font-size: 9px;
+}
+
+.student-logout {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 11px 12px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #ffb9b9;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.student-logout:hover {
+  background: #392a3b;
+}
+
+/* MAIN CONTENT */
+
+.student-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  margin-left: 180px;
+  padding: 25px 27px;
+}
+
+.student-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.student-breadcrumb {
+  display: block;
+  margin-bottom: 7px;
+  color: #8a96aa;
+  font-size: 11px;
+}
+
+.student-topbar h1 {
+  margin: 0;
+  color: #17233b;
+  font-size: 25px;
+}
+
+.student-topbar p {
+  margin: 7px 0 0;
+  color: #7c879a;
+  font-size: 12px;
+}
+
+.student-topbar-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 13px;
+  border: 1px solid #e9edf5;
+  border-radius: 11px;
+  background: #ffffff;
+}
+
+.student-top-avatar {
+  width: 36px;
+  height: 36px;
+}
+
+.student-topbar-user strong,
+.student-topbar-user span {
+  display: block;
+}
+
+.student-topbar-user strong {
+  font-size: 12px;
+}
+
+.student-topbar-user span {
+  margin-top: 3px;
+  color: #8792a5;
+  font-size: 10px;
+}
+
+/* WELCOME BANNER */
+
+.student-welcome-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 220px;
+  overflow: hidden;
+  padding: 30px 33px;
+  border-radius: 15px;
+  background: linear-gradient(110deg, #10274d, #1c5597 75%, #287bc7);
+  color: #ffffff;
+}
+
+.student-welcome-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.welcome-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #c6e1ff;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.student-welcome-banner h2 {
+  margin: 15px 0 10px;
+  color: #ffffff;
+  font-size: 27px;
+}
+
+.student-welcome-banner p {
+  max-width: 510px;
+  margin: 0 0 20px;
+  color: #d4e3f7;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.welcome-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #174d89;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.welcome-action:hover {
+  background: #eaf3ff;
+}
+
+.welcome-illustration {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 145px;
+  height: 145px;
+  margin-right: 20px;
+  color: #d6eaff;
+}
+
+.welcome-illustration-circle {
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  border: 1px solid #ffffff33;
+  border-radius: 50%;
+}
+
+/* SECTION HEADINGS */
+
+.student-overview-section,
+.student-quick-section {
+  margin-top: 28px;
+}
+
+.student-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.student-section-heading h2 {
+  margin: 0;
+  color: #1a2943;
+  font-size: 17px;
+}
+
+.student-section-heading p {
+  margin: 6px 0 0;
+  color: #8994a6;
+  font-size: 11px;
+}
+
+/* REFRESH */
+
+.student-refresh {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid #e1e7f0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #40516e;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.student-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* OVERVIEW CARDS */
+
+.student-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.student-overview-card {
+  min-height: 155px;
+  padding: 19px;
+  border: 1px solid #e9edf5;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 16px #182c4a08;
+}
+
+.overview-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.overview-icon,
+.quick-action-icon {
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.overview-icon {
+  width: 40px;
+  height: 40px;
+}
+
+.overview-blue,
+.action-blue {
+  background: #e8f2ff;
+  color: #2678d5;
+}
+
+.overview-green,
+.action-green {
+  background: #e6f8ef;
+  color: #1b9b61;
+}
+
+.overview-purple,
+.action-purple {
+  background: #f0ebff;
+  color: #7552cb;
+}
+
+.overview-label {
+  color: #9aa5b6;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.student-overview-card h3 {
+  margin: 15px 0 5px;
+  color: #192a45;
+  font-size: 24px;
+}
+
+.student-overview-card > p {
+  margin: 0;
+  color: #8994a6;
+  font-size: 11px;
+}
+
+.overview-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 11px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #2878d0;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* QUICK ACCESS */
+
+.student-quick-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.student-quick-card {
+  padding: 20px;
+  border: 1px solid #e9edf5;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 16px #182c4a08;
+  transition: 0.2s;
+}
+
+.student-quick-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px #182c4a12;
+}
+
+.quick-action-icon {
+  width: 44px;
+  height: 44px;
+}
+
+.student-quick-card h3 {
+  margin: 16px 0 8px;
+  color: #1c2b45;
+  font-size: 14px;
+}
+
+.student-quick-card p {
+  min-height: 45px;
+  margin: 0;
+  color: #8792a5;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.student-quick-card button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #2678d5;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* HELP */
+
+.student-help-banner {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 25px;
+  padding: 17px 20px;
+  border: 1px solid #d9eaff;
+  border-radius: 11px;
+  background: #eaf3ff;
+}
+
+.student-help-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #2878d0;
+}
+
+.student-help-banner h3 {
+  margin: 0 0 5px;
+  color: #21436d;
+  font-size: 13px;
+}
+
+.student-help-banner p {
+  margin: 0;
+  color: #66809f;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* ERROR */
+
+.student-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding: 13px 16px;
+  border-radius: 9px;
+  background: #fff0f0;
+  color: #b42318;
+  font-size: 12px;
+}
+
+.student-error button {
+  padding: 7px 12px;
+  border: 1px solid #f0caca;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #b42318;
+  cursor: pointer;
+}
+
+/* FOOTER */
+
+.student-footer {
+  padding: 25px 10px 5px;
+  color: #9aa4b4;
+  font-size: 10px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .student-main {
+    padding: 22px;
+  }
+
+  .student-overview-grid,
+  .student-quick-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .student-layout .student-sidebar {
+    width: 75px !important;
+    min-width: 75px !important;
+    padding: 20px 9px;
+  }
+
+  .student-brand {
+    justify-content: center;
+    padding: 5px 0 22px;
+  }
+
+  .student-brand > div:last-child,
+  .student-role-label,
+  .student-nav-link span,
+  .student-sidebar-profile > div:last-child,
+  .student-logout {
+    display: none;
+  }
+
+  .student-layout .student-nav-link {
+    justify-content: center !important;
+    padding: 13px 8px !important;
+  }
+
+  .student-sidebar-bottom {
+    display: flex;
+    justify-content: center;
+  }
+
+  .student-sidebar-profile {
+    display: none;
+  }
+
+  .student-main {
+    margin-left: 75px;
+    padding: 20px 15px;
+  }
+
+  .student-welcome-banner {
+    padding: 23px;
+  }
+
+  .welcome-illustration {
+    display: none;
+  }
+
+  .student-overview-grid,
+  .student-quick-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .student-topbar-user {
+    display: none;
+  }
+}
+
+@media (max-width: 450px) {
+  .student-topbar h1 {
+    font-size: 22px;
+  }
+
+  .student-welcome-banner h2 {
+    font-size: 22px;
+  }
+
+  .student-welcome-banner {
+    padding: 20px 17px;
+  }
+}
+
+/* ==========================================
+   AVAILABLE ROOMS - NAVY BLUE THEME
+========================================== */
+
+/* Student sidebar navigation */
+.student-layout .sidebar-brand {
+  color: #ffffff;
+}
+
+.student-layout .student-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.student-layout .sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #cbd5e1;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.student-layout .sidebar-link svg {
+  color: #cbd5e1;
+}
+
+.student-layout .sidebar-link:hover {
+  background: #1e2d49;
+  color: #ffffff;
+}
+
+.student-layout .sidebar-link.active {
+  background: #2389f8;
+  color: #ffffff;
+}
+
+.student-layout .sidebar-link.active svg {
+  color: #ffffff;
+}
+
+/* Available rooms welcome banner */
+.student-layout .rooms-intro {
+  background: linear-gradient(
+    110deg,
+    #10274d,
+    #1c5597 75%,
+    #287bc7
+  ) !important;
+  color: #ffffff;
+}
+
+.student-layout .rooms-intro h2 {
+  color: #ffffff;
+}
+
+.student-layout .rooms-intro p {
+  color: #d4e3f7;
+}
+
+.student-layout .rooms-intro .rooms-eyebrow {
+  color: #c6e1ff;
+}
+
+.student-layout .rooms-intro-icon {
+  color: #d6eaff;
+}
+
+/* Hostel room cards */
+.student-layout .room-card {
+  border: 1px solid #dce5f1;
+  background: #ffffff;
+  border-radius: 12px;
+  transition: 0.2s ease;
+}
+
+.student-layout .room-card:hover {
+  border-color: #9fc8f5;
+  box-shadow: 0 8px 22px rgba(16, 39, 77, 0.10);
+}
+
+.student-layout .room-card-header > svg {
+  color: #1768c5;
+}
+
+/* Room facilities */
+.student-layout .room-facilities span {
+  background: #eaf3ff;
+  color: #174d89;
+}
+
+/* View Block Rooms and View Room buttons */
+.student-layout .room-view-button {
+  background: #1768c5 !important;
+  color: #ffffff !important;
+  border: none;
+  transition: 0.2s ease;
+}
+
+.student-layout .room-view-button:hover:not(:disabled) {
+  background: #1256a3 !important;
+}
+
+.student-layout .room-view-button:disabled {
+  background: #aab8ca !important;
+  color: #ffffff !important;
+  cursor: not-allowed;
+}
+
+/* Refresh and All Blocks buttons */
+.student-layout .rooms-refresh-button {
+  background: #ffffff;
+  color: #1768c5;
+  border: 1px solid #cbdcf0;
+}
+
+.student-layout .rooms-refresh-button:hover {
+  background: #eaf3ff;
+}
+
+/* Room page icons and headings */
+.student-layout .rooms-section-header h2 {
+  color: #17233b;
+}
+
+.student-layout .rooms-eyebrow {
+  color: #1768c5;
+}
+
+/* ==========================================
+   STUDENT PROFILE - NAVY BLUE THEME
+========================================== */
+
+/* Profile page background */
+.profile-pro-layout {
+  background: #f4f7fb !important;
+}
+
+/* Profile header */
+.profile-pro-header h1 {
+  color: #17233b !important;
+}
+
+.profile-pro-eyebrow {
+  color: #1768c5 !important;
+}
+
+.profile-pro-header p {
+  color: #718096 !important;
+}
+
+/* Refresh button */
+.profile-pro-refresh {
+  background: #ffffff !important;
+  color: #1768c5 !important;
+  border: 1px solid #cbdcf0 !important;
+}
+
+.profile-pro-refresh:hover {
+  background: #eaf3ff !important;
+}
+
+/* Main profile card */
+.profile-pro-card {
+  background: #ffffff !important;
+  border: 1px solid #dce5f1 !important;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+/* Top cover banner */
+.profile-pro-cover {
+  background: linear-gradient(
+    110deg,
+    #10274d,
+    #1c5597 75%,
+    #287bc7
+  ) !important;
+}
+
+/* Student avatar */
+.profile-pro-avatar {
+  background: #dceaff !important;
+  color: #1768c5 !important;
+  border: 4px solid #ffffff !important;
+}
+
+/* Student name and email */
+.profile-pro-name h2 {
+  color: #17233b !important;
+}
+
+.profile-pro-name p {
+  color: #718096 !important;
+}
+
+/* Student account badge */
+.profile-pro-role {
+  background: #eaf3ff !important;
+  color: #1768c5 !important;
+}
+
+/* Registered account status */
+.profile-pro-active {
+  color: #1768c5 !important;
+}
+
+/* Divider */
+.profile-pro-divider {
+  border-color: #e2e8f0 !important;
+}
+
+/* Account details heading */
+.profile-pro-section-heading span {
+  color: #1768c5 !important;
+}
+
+.profile-pro-section-heading h3 {
+  color: #17233b !important;
+}
+
+.profile-pro-section-heading p {
+  color: #718096 !important;
+}
+
+/* Personal information cards */
+.profile-pro-item {
+  background: #ffffff !important;
+  border: 1px solid #dce5f1 !important;
+  border-radius: 10px;
+}
+
+.profile-pro-item-icon {
+  background: #eaf3ff !important;
+  color: #1768c5 !important;
+}
+
+.profile-pro-item-content span {
+  color: #718096 !important;
+}
+
+.profile-pro-item-content strong {
+  color: #17233b !important;
+}
+
+/* Footer */
+.profile-pro-footer {
+  color: #8792a5 !important;
+}
+
+/* Loading and error messages */
+.profile-pro-message {
+  color: #1768c5;
+}
+
+.profile-pro-error {
+  background: #fff0f0;
+  color: #b42318;
+}
+
+/* ==========================================
+   MY BOOKINGS - HOSTEL ROOM CARD DESIGN
+========================================== */
+
+/* Main booking section */
+.student-room-section {
+  padding: 23px;
+  background: #ffffff;
+  border: 1px solid #dce5f1;
+  border-radius: 13px;
+  box-shadow: 0 4px 15px rgba(16, 39, 77, 0.04);
+}
+
+/* Section heading */
+.student-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.section-eyebrow {
+  color: #1768c5;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.student-section-header h2 {
+  margin: 9px 0;
+  color: #17233b;
+  font-size: 21px;
+}
+
+.student-section-header p {
+  margin: 0;
+  color: #718096;
+  font-size: 13px;
+}
+
+/* Booking count */
+.room-summary-line {
+  padding: 14px 0;
+  margin-bottom: 15px;
+  border-top: 1px solid #e5eaf1;
+  border-bottom: 1px solid #e5eaf1;
+}
+
+.room-summary-line > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #1768c5;
+}
+
+.room-summary-line strong {
+  color: #17233b;
+  font-size: 14px;
+}
+
+.room-summary-line span {
+  color: #53647d;
+  font-size: 13px;
+}
+
+/* Booking list */
+.bookings-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 15px;
+}
+
+/* Individual booking card */
+.booking-card {
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #dce5f1;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(16, 39, 77, 0.05);
+  transition: 0.2s ease;
+}
+
+.booking-card:hover {
+  border-color: #9fc8f5;
+  box-shadow: 0 8px 22px rgba(16, 39, 77, 0.09);
+  transform: translateY(-2px);
+}
+
+/* Card top */
+.booking-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 17px;
+}
+
+.booking-room-icon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 10px;
+  background: #eaf3ff;
+  color: #1768c5;
+}
+
+/* Booking status */
+.booking-status {
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.booking-status.approved {
+  background: #e6f8ef;
+  color: #16834d;
+}
+
+.booking-status.pending {
+  background: #fff5df;
+  color: #a66b00;
+}
+
+.booking-status.rejected {
+  background: #fff0f0;
+  color: #c0392b;
+}
+
+/* Room title */
+.booking-card h2 {
+  margin: 0 0 9px;
+  color: #17233b;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Room location */
+.booking-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0 0 18px;
+  color: #718096;
+  font-size: 12px;
+}
+
+.booking-location svg {
+  color: #1768c5;
+}
+
+/* Booking information grid */
+.booking-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 17px 0;
+  border-top: 1px solid #e5eaf1;
+  border-bottom: 1px solid #e5eaf1;
+}
+
+.booking-info p {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  color: #8994a6;
+  font-size: 11px;
+}
+
+.booking-info strong {
+  color: #17233b;
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* Booking remarks */
+.booking-remarks {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #eaf3ff;
+  color: #174d89;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Empty state */
+.student-empty-state {
+  padding: 40px 20px;
+  text-align: center;
+  color: #718096;
+}
+
+.student-empty-state svg {
+  color: #1768c5;
+}
+
+.student-empty-state h3 {
+  color: #17233b;
+}
+
+.student-view-all {
+  padding: 11px 17px;
+  border: none;
+  border-radius: 7px;
+  background: #1768c5;
+  color: white;
+  cursor: pointer;
+}
+
+.student-view-all:hover {
+  background: #1256a3;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+  .bookings-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .student-room-section {
+    padding: 15px;
+  }
+
+  .student-section-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .booking-info {
+    grid-template-columns: 1fr;
+  }
+}
