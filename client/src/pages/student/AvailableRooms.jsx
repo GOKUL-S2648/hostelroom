@@ -42,7 +42,7 @@ function AvailableRooms() {
       }
 
       const response = await axios.get(
-        "http://smart-hostel-backend-4izg.onrender.com/api/rooms",
+        "https://smart-hostel-backend-4izg.onrender.com/api/rooms",
         {
           headers: {
             Authorization: `Bearer ${token}`

@@ -29,7 +29,7 @@ function MyBookings() {
       const token = localStorage.getItem("token");
 
       const response = await axios.get(
-        "http://smart-hostel-backend-4izg.onrender.com/api/bookings/my",
+        "https://smart-hostel-backend-4izg.onrender.com/api/bookings/my",
         {
           headers: {
             Authorization: `Bearer ${token}`

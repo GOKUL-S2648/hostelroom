@@ -50,9 +50,9 @@ function Reports() {
 
       const [roomResponse, studentResponse, bookingResponse] =
         await Promise.all([
-          axios.get("http://smart-hostel-backend-4izg.onrender.com/api/rooms", config),
-          axios.get("http://smart-hostel-backend-4izg.onrender.com/api/students", config),
-          axios.get("http://smart-hostel-backend-4izg.onrender.com/api/bookings", config)
+          axios.get("https://smart-hostel-backend-4izg.onrender.com/api/rooms", config),
+          axios.get("https://smart-hostel-backend-4izg.onrender.com/api/students", config),
+          axios.get("https://smart-hostel-backend-4izg.onrender.com/api/bookings", config)
         ]);
 
       setRooms(roomResponse.data.rooms || []);

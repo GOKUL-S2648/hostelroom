@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import "./AdminPages.css";
 
-const API = "http://smart-hostel-backend-4izg.onrender.com/api/rooms";
+const API = "https://smart-hostel-backend-4izg.onrender.com/api/rooms";
 
 const emptyForm = {
   roomNumber: "",

@@ -35,7 +35,7 @@ function Login() {
 
     try {
       const response = await axios.post(
-        "http://smart-hostel-backend-4izg.onrender.com/api/auth/login",
+        "https://smart-hostel-backend-4izg.onrender.com/api/auth/login",
         {
           email: email.trim().toLowerCase(),
           password: password.trim()

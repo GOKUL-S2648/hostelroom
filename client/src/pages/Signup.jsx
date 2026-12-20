@@ -47,7 +47,7 @@ function Signup() {
     try {
       setLoading(true);
 
-      await axios.post("http://smart-hostel-backend-4izg.onrender.com/api/auth/register", {
+      await axios.post("https://smart-hostel-backend-4izg.onrender.com/api/auth/register", {
         name: form.name.trim(),
         email: form.email.trim().toLowerCase(),
         phone: form.phone.trim(),

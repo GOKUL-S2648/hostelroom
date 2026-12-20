@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 import "./StudentSupport.css";
 
-const API = "http://smart-hostel-backend-4izg.onrender.com/api/support";
+const API = "https://smart-hostel-backend-4izg.onrender.com/api/support";
 
 function StudentSupport() {
   const navigate = useNavigate();
