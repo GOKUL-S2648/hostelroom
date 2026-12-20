@@ -37,7 +37,7 @@ function RoomDetails() {
       setError("");
 
       const response = await axios.get(
-        `http://localhost:5000/api/rooms/${id}`,
+        `http://smart-hostel-backend-4izg.onrender.com/api/rooms/${id}`,
         config
       );
 
@@ -63,7 +63,7 @@ function RoomDetails() {
       setMessage("");
 
       await axios.post(
-        "http://localhost:5000/api/bookings",
+        "http://smart-hostel-backend-4izg.onrender.com/api/bookings",
         { roomId: id },
         config
       );

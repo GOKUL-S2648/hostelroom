@@ -36,7 +36,7 @@ function StudentProfile() {
       }
 
       const response = await axios.get(
-        "http://localhost:5000/api/auth/profile",
+        "http://smart-hostel-backend-4izg.onrender.com/api/auth/profile",
         {
           headers: {
             Authorization: `Bearer ${token}`

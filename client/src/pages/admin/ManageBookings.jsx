@@ -47,7 +47,7 @@ function ManageBookings() {
       }
 
       const response = await axios.get(
-        "http://localhost:5000/api/bookings",
+        "http://smart-hostel-backend-4izg.onrender.com/api/bookings",
         config
       );
 
@@ -78,7 +78,7 @@ function ManageBookings() {
       setMessage("");
 
       await axios.put(
-        `http://localhost:5000/api/bookings/${bookingId}/approve`,
+        `http://smart-hostel-backend-4izg.onrender.com/api/bookings/${bookingId}/approve`,
         {},
         config
       );
@@ -107,7 +107,7 @@ function ManageBookings() {
       setMessage("");
 
       await axios.put(
-        `http://localhost:5000/api/bookings/${bookingId}/reject`,
+        `http://smart-hostel-backend-4izg.onrender.com/api/bookings/${bookingId}/reject`,
         { remarks: "Booking rejected by admin" },
         config
       );

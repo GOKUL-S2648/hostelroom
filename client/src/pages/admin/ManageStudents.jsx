@@ -38,7 +38,7 @@ function ManageStudents() {
       const token = localStorage.getItem("token");
 
       const response = await axios.get(
-        "http://localhost:5000/api/students",
+        "http://smart-hostel-backend-4izg.onrender.com/api/students",
         {
           headers: {
             Authorization: `Bearer ${token}`
