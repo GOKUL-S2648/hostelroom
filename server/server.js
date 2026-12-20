@@ -1,6 +1,8 @@
+
 import dns from "node:dns";
 
 dns.setServers(["8.8.8.8", "8.8.4.4"]);
+
 import express from "express";
 import dotenv from "dotenv";
 import cors from "cors";
@@ -10,19 +12,21 @@ import authRoutes from "./routes/authRoutes.js";
 import roomRoutes from "./routes/roomRoutes.js";
 import bookingRoutes from "./routes/bookingRoutes.js";
 import studentRoutes from "./routes/studentRoutes.js";
+import supportRoutes from "./routes/supportRoutes.js";
 
 dotenv.config();
 
 const app = express();
+
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-
 app.use(cors());
-app.use(express.json());
+
 app.use("/api/rooms", roomRoutes);
 app.use("/api/bookings", bookingRoutes);
-
 app.use("/api/students", studentRoutes);
+app.use("/api/support", supportRoutes);
+app.use("/api/auth", authRoutes);
 
 app.get("/", (req, res) => {
   res.json({
@@ -30,8 +34,6 @@ app.get("/", (req, res) => {
     message: "Smart Hostel Portal API is running"
   });
 });
-
-app.use("/api/auth", authRoutes);
 
 const PORT = process.env.PORT || 5000;
 

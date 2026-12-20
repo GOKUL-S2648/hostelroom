@@ -7,6 +7,7 @@ import {
   BedDouble,
   ClipboardList,
   UserRound,
+  LifeBuoy,
   LogOut,
   Building2,
   ArrowUpRight,
@@ -105,6 +106,11 @@ function StudentDashboard() {
       label: "My Profile",
       icon: UserRound,
       path: "/student/profile"
+    },
+    {
+      label: "Support Desk",
+      icon: LifeBuoy,
+      path: "/student/support"
     }
   ];
 
@@ -403,20 +409,33 @@ function StudentDashboard() {
 
         </section>
 
-        {/* HELP */}
-        <section className="student-help-banner">
+        {/* HELP / SUPPORT */}
+        <section
+          className="student-help-banner"
+          onClick={() => navigate("/student/support")}
+          role="button"
+          tabIndex={0}
+          onKeyDown={event => {
+            if (event.key === "Enter" || event.key === " ") {
+              navigate("/student/support");
+            }
+          }}
+          style={{ cursor: "pointer" }}
+        >
 
           <div className="student-help-icon">
-            <Clock3 size={23} />
+            <LifeBuoy size={23} />
           </div>
 
           <div>
             <h3>Need assistance?</h3>
             <p>
-              Contact your hostel administrator for booking-related
-              questions or support.
+              Raise a support request and contact your hostel
+              administrator.
             </p>
           </div>
+
+          <ArrowUpRight size={20} />
 
         </section>
 

@@ -19,7 +19,8 @@ import {
   ChevronRight,
   CheckCircle2,
   Clock3,
-  XCircle
+  XCircle,
+  LifeBuoy
 } from "lucide-react";
 
 import "./AdminDashboard.css";
@@ -178,6 +179,11 @@ function AdminDashboard() {
       title: "Reports",
       icon: BarChart3,
       path: "/admin/reports"
+    },
+    {
+      title: "Support Desk",
+      icon: LifeBuoy,
+      path: "/admin/support"
     }
   ];
 

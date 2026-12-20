@@ -11,12 +11,14 @@ import AvailableRooms from "./pages/student/AvailableRooms";
 import RoomDetails from "./pages/student/RoomDetails";
 import MyBookings from "./pages/student/MyBookings";
 import StudentProfile from "./pages/student/StudentProfile";
+import StudentSupport from "./pages/student/StudentSupport";
 
 import AdminDashboard from "./pages/admin/AdminDashboard";
 import ManageRooms from "./pages/admin/ManageRooms";
 import ManageStudents from "./pages/admin/ManageStudents";
 import ManageBookings from "./pages/admin/ManageBookings";
 import Reports from "./pages/admin/Reports";
+import AdminSupport from "./pages/admin/AdminSupport";
 
 function App() {
   const navigate = useNavigate();
@@ -44,6 +46,7 @@ function App() {
       <Route path="/student/rooms/:id" element={<RoomDetails />} />
       <Route path="/student/bookings" element={<MyBookings />} />
       <Route path="/student/profile" element={<StudentProfile />} />
+      <Route path="/student/support" element={<StudentSupport />} />
 
       {/* Admin */}
       <Route path="/admin" element={<AdminDashboard />} />
@@ -51,6 +54,7 @@ function App() {
       <Route path="/admin/students" element={<ManageStudents />} />
       <Route path="/admin/bookings" element={<ManageBookings />} />
       <Route path="/admin/reports" element={<Reports />} />
+      <Route path="/admin/support" element={<AdminSupport />} />
 
       {/* Fallback */}
       <Route path="*" element={<Navigate to="/" replace />} />
