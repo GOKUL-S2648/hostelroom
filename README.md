@@ -405,6 +405,34 @@ Record test results based on actual execution. Do not claim tests have passed un
 
 ---
 
+
+## 🤖 Code0 Development Experience
+
+The Code0 VS Code extension was used during the
+development review and analysis of this project.
+
+The following four development activities were
+performed:
+
+1. **Project Architecture Analysis**
+   - Reviewed frontend, backend, database and authentication architecture.
+
+2. **Backend API and Security Review**
+   - Analysed Express APIs, JWT authentication, authorization and error handling.
+
+3. **MongoDB Database Design Review**
+   - Reviewed Mongoose schemas, relationships, validation and indexes.
+
+4. **Frontend Architecture and Functionality Review**
+   - Analysed React components, routing, API integration and responsive design.
+
+Each activity included independent verification of
+Code0 recommendations against the existing source code.
+
+For detailed documentation, see
+[`CODE0_USAGE.md`](./CODE0_USAGE.md).
+
+
 ## 👨‍💻 Repository
 
 **GitHub:** https://github.com/GOKUL-S2648/hostelroom
