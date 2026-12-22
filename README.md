@@ -6,14 +6,6 @@ A web-based hostel management platform designed to simplify student accommodatio
 
 ---
 
-## 🚀 Live Demo
-
-- **Frontend:** `ADD_YOUR_RENDER_FRONTEND_URL_HERE`
-- **Backend API:** `ADD_YOUR_RENDER_BACKEND_URL_HERE`
-
-Replace the two values above with your actual Render URLs after deployment.
-
----
 
 ## 🚀 Project Overview
 
